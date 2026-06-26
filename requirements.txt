@@ -1,9 +1,0 @@
-streamlit
-numpy
-opencv-python
-scikit-image
-scikit-learn
-joblib
-pillow
-pandas
-plotly
